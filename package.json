@@ -1,0 +1,15 @@
+{
+  "name": "erc-20-address-generator",
+  "version": "1.0.0",
+  "description": "Ethereum vanity address generator using multi-threading",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "ethers": "^6.16.0"
+  }
+}
